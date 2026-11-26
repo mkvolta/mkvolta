@@ -69,19 +69,6 @@ Building scalable systems, designing robust architectures, and creating impactfu
 
 ---
 
-## 🚀 Selected Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| **Identity Server SSO** | Single sign-on service with centralized authentication, token issuance and role-based access | .NET, IdentityServer4, OpenID Connect, Docker |
-| **Ticket Management** | Ticketing system for registering, tracking and managing support tickets | ASP.NET Core, SQL Server, CQRS, Mediator, FluentScheduler |
-| **MajesticApp** | Backend services with authentication, JWT authorization and multilingual product management | ASP.NET Core, C#, JWT, REST API |
-| **Gold Market** | Backend platform for a gold trading and market application | ASP.NET Core, C#, REST API |
-| **Unity Games** | Gavij, NinjaCars and UntilCalm, plus Global Game Jam entries | Unity, C# |
-| **Nginx Log Parser** | Open source Python library for parsing Nginx access and error logs | Python, Nginx |
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
