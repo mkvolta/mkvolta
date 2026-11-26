@@ -8,7 +8,6 @@ Building scalable systems, designing robust architectures, and creating impactfu
 
 <a href="https://www.linkedin.com/in/mehdi-khajehyar-23291b249/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://t.me/Mehdi_Khajehyar"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:mehdikhajehyar99@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -17,9 +16,6 @@ Building scalable systems, designing robust architectures, and creating impactfu
 ## 👨‍💻 About Me
 
 - 🔭 Backend engineer specializing in the **.NET ecosystem**: software architecture, distributed systems and microservices
-- 🏢 Currently leading backend development at **TebyanSmart**
-- 🎓 M.Sc. in Software Engineering, Shahid Beheshti University
-- 📍 Based in Tehran, Iran
 - 🧩 I enjoy solving complex engineering problems, improving system design and helping teams ship reliable software
 - 📫 Open to opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/mehdi-khajehyar-23291b249/) or [Telegram](https://t.me/Mehdi_Khajehyar)
 
@@ -90,8 +86,8 @@ Building scalable systems, designing robust architectures, and creating impactfu
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=m3hdikh4jehy4r&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m3hdikh4jehy4r&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mkvolta&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkvolta&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
